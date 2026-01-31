@@ -1,0 +1,1 @@
+﻿positionForPages[24]={page:24,positions:[{word:"14 ",left:0.490278,top:0.920409,width:0.024510,height:0.016773},{word:"Figure 1.12:",left:0.243758,top:0.675225,width:0.101196,height:0.016772},{word:" A Turbocharged engine System for Energy Balance ",left:0.344984,top:0.675225,width:0.416160,height:0.016772}]};
